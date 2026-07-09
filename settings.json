@@ -1,0 +1,18 @@
+{
+  "default_ship_classes": [
+    "T1 Cruiser",
+    "T1 Destroyer",
+    "T1 Frigate"
+  ],
+  "default_races": [
+    "Amarr",
+    "Caldari",
+    "Gallente",
+    "Minmatar"
+  ],
+  "default_purposes": [],
+  "cache_images": true,
+  "image_size": 512,
+  "image_server": "esi",
+  "test_key": "test_value"
+}
