@@ -10,7 +10,13 @@
     "Gallente",
     "Minmatar"
   ],
-  "default_purposes": [],
+  "default_purposes": [
+    "Combat",
+    "EWAR",
+    "Exploration",
+    "Logistics",
+    "Tackle"
+  ],
   "cache_images": true,
   "image_size": 512,
   "image_server": "esi",
