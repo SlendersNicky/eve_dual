@@ -14,6 +14,12 @@ CLASS_ORDER = [
     "Heavy Interdiction Cruiser", "Logistics", "Strategic Cruiser", "Attack Battlecruiser",
     "Marauder", "Black Ops", "Stealth Bomber", "Combat Recon Ship", "Tactical Destroyer",
     "Command Ship", "Command Destroyer", "Electronic Attack Ship", "Logistics Frigate",
+    "Corvette", "Hauler", "Capsule", "Shuttle", "Interdictor", "Mining Barge", "Exhumer",
+    "Deep Space Transport", "Freighter", "Jump Freighter", "Blockade Runner",
+    "Industrial Command Ship", "Prototype Exploration Ship", "Expedition Frigate",
+    "Expedition Command Ship", "Titan", "Dreadnought", "Lancer Dreadnought", "Carrier",
+    "Supercarrier", "Force Auxiliary", "Capital Industrial Ship", "Command Carrier",
+    "Flag Cruiser", "Citizen Ships",
 ]
 
 
